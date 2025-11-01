@@ -1,0 +1,5 @@
+{
+  "name": "Colony Complaint Management",
+  "description": "A web application for residents of a colony to register complaints (electrical, civil, miscellaneous). The app features distinct portals for customers, departments, and an admin for comprehensive complaint tracking, resolution, and department management.",
+  "requestFramePermissions": []
+}
